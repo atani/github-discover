@@ -13,8 +13,8 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@remotion/bundler": "4.0.546",
-    "@remotion/cli": "4.0.546",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "react": "19.3.1",
