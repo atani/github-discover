@@ -13,13 +13,13 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@remotion/bundler": "4.0.549",
-    "@remotion/cli": "4.0.549",
-    "@types/react": "19.3.0",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.546",
-    "typescript": "7.0.2"
+    "remotion": "4.0.551",
+    "typescript": "7.1.2"
   }
 }
